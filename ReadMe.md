@@ -4,7 +4,7 @@
 The Employee Management System (EMS) is a centralized platform for managing the full employee lifecycle,from onboarding and role assignment to performnce tracking and offboarding.
 
 ## Team Member
-- Shenndage Prajwal
+- Shendage Prajwal
 - Somwanshi Abhinandan
 - Navale Vivek
 
